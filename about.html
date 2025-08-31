@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Echostyle – عنّا</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+  body{background:var(--bg);font-family:"Tajawal",sans-serif;margin:0;color:var(--text)}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:50}
+  .container{max-width:900px;margin:auto;padding:0 18px}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{font-weight:800;display:flex;align-items:center;gap:10px}
+  .logo-mark{width:34px;height:34px;border-radius:12px;
+    background:conic-gradient(from 30deg, var(--rose-1), var(--rose-2), var(--rose-1))}
+  .menu{display:flex;gap:18px}
+  .menu a{color:#444;font-weight:600;text-decoration:none}
+  .menu a:hover{opacity:.8}
+  main{padding:40px 0}
+  h1{font-size:28px;margin-bottom:20px;text-align:center}
+  .about-card{
+    background:#fff;padding:28px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.06);
+    display:grid;gap:20px;line-height:1.8;font-size:16px
+  }
+  .highlight{color:var(--rose-2);font-weight:700}
+  footer{margin-top:40px;padding:20px;border-top:1px solid #eee;color:#555;font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo-mark"></span> Echostyle</a>
+    <nav class="menu">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="donate.html">تبرعي</a>
+      <a href="about.html">عنّا</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>من نحن؟ 🌸</h1>
+  <div class="about-card">
+    <p>
+      <span class="highlight">Echostyle</span> مشروع ريادة أعمال بيئي–اجتماعي، هدفه معالجة مشكلة 
+      <strong>هدر الملابس</strong> وتأثيرها السلبي على البيئة والمجتمع.
+    </p>
+    <p>
+      نقوم بجمع الملابس المستعملة، ثم تنظيفها وتعقيمها وكيّها وفرزها بعناية. 
+      بعد ذلك نعيد تصويرها بشكل جذاب ونشرها على صفحاتنا الإلكترونية 
+      لإعادة بيعها بأسعار رمزية.
+    </p>
+    <p>
+      بهالطريقة منساهم بتخفيف <strong>التلوث البيئي</strong> الناتج عن تراكم النفايات، 
+      ومنساعد العائلات بإنها تلاقي ملابس حلوة وبجودة جيدة بأسعار مناسبة.
+    </p>
+    <p>
+      مشروعنا يدعم أهداف <strong>التنمية المستدامة – SDGs</strong> مثل: 
+      <br>
+      القضاء على الفقر، الاستهلاك المسؤول، العمل المناخي، والمساواة.
+    </p>
+    <p>
+      رؤيتنا: 🌿 عالم أنيق وأجمل، حيث الموضة = استدامة + مسؤولية.
+    </p>
+  </div>
+</main>
+
+<footer>
+  © <span id="year"></span> Echostyle – موضة مستدامة
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

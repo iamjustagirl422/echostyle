@@ -1,0 +1,92 @@
+ <!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Echostyle – تبرعي بملابسك</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+  body{background:var(--bg);font-family:"Tajawal",sans-serif;margin:0;color:var(--text)}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:50}
+  .container{max-width:800px;margin:auto;padding:0 18px}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{font-weight:800;display:flex;align-items:center;gap:10px}
+  .logo-mark{width:34px;height:34px;border-radius:12px;
+    background:conic-gradient(from 30deg, var(--rose-1), var(--rose-2), var(--rose-1))}
+  .menu{display:flex;gap:18px}
+  .menu a{color:#444;font-weight:600;text-decoration:none}
+  .menu a:hover{opacity:.8}
+  h1{margin:28px 0 12px;font-size:26px;text-align:center}
+  p.desc{text-align:center;color:#666;margin-bottom:24px}
+  form{background:#fff;padding:24px;border-radius:18px;
+       box-shadow:0 6px 16px rgba(0,0,0,.06);display:grid;gap:16px}
+  label{font-weight:600;font-size:14px}
+  input,textarea{
+    width:100%;padding:10px 12px;border:1px solid #ccc;border-radius:10px;
+    font-family:"Tajawal",sans-serif;font-size:15px
+  }
+  textarea{min-height:90px;resize:vertical}
+  button{
+    background:linear-gradient(135deg,var(--rose-1),var(--rose-2));
+    border:none;border-radius:999px;padding:10px 20px;font-weight:700;
+    font-size:15px;cursor:pointer;transition:.25s
+  }
+  button:hover{opacity:.85}
+  footer{margin-top:40px;padding:20px;border-top:1px solid #eee;color:#555;font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo-mark"></span> Echostyle</a>
+    <nav class="menu">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="donate.html">تبرعي</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>تبرعي بملابسك 🌿</h1>
+  <p class="desc">شاركي معنا بمساعدة المجتمع والبيئة عبر التبرع بملابسك المستعملة.</p>
+
+  <form onsubmit="handleSubmit(event)">
+    <div>
+      <label>الاسم الكامل</label>
+      <input type="text" name="name" required>
+    </div>
+    <div>
+      <label>رقم الهاتف</label>
+      <input type="tel" name="phone" required>
+    </div>
+    <div>
+      <label>وصف الملابس</label>
+      <textarea name="items" placeholder="مثال: ٣ قمصان + جاكيت شتوي" required></textarea>
+    </div>
+    <div>
+      <label>العنوان أو مكان التسليم</label>
+      <input type="text" name="address" required>
+    </div>
+    <button type="submit">إرسال التبرع ✨</button>
+  </form>
+</main>
+
+<footer>
+  © <span id="year"></span> Echostyle – موضة مستدامة
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  function handleSubmit(e){
+    e.preventDefault();
+    alert("شكرًا لتبرعك 💚 سنتواصل معك قريبًا!");
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
